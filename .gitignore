@@ -1,0 +1,6 @@
+# 스크립트 실행 중 생기는 중간 산출물
+scripts/pages/
+scripts/views/
+scripts/late_all.json
+__pycache__/
+*.pyc
