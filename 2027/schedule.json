@@ -3,6 +3,7 @@
   "status": "draft_approved_by_steering_committee",
   "status_label": "운영위원회 원안 가결('안') · 공지사항 미게시",
   "verified_at": "2026-12-28",
+  "updated_at": "2026-12-28",
   "source_document": "2027년도 종로구의회 연간 의사일정안 (제355회 운영위원회 제2차 회의록 부록 1, 2026-11-25 원안 가결)",
   "total_sessions": 7,
   "total_days": 93,
@@ -21,6 +22,9 @@
       "end_date": "2027-02-22",
       "days": 7,
       "agenda": ["2027년도 업무보고"],
+      "status": "draft",
+      "minutes_uploaded": 0,
+      "last_minutes_updated_at": null,
       "plenary_dates": null,
       "plenary_dates_note": "연간 의사일정안에 없음. 회기별로 운영위원회에서 의사일정(안)을 심사해 결정 (2026-12-28 기준 미게시)."
     },
@@ -33,6 +37,9 @@
       "end_date": "2027-03-24",
       "days": 9,
       "agenda": ["결산검사위원 선임", "안건처리", "구정질문"],
+      "status": "draft",
+      "minutes_uploaded": 0,
+      "last_minutes_updated_at": null,
       "plenary_dates": null,
       "plenary_dates_note": "연간 의사일정안에 없음. 회기별로 운영위원회에서 의사일정(안)을 심사해 결정 (2026-12-28 기준 미게시)."
     },
@@ -45,6 +52,9 @@
       "end_date": "2027-04-28",
       "days": 9,
       "agenda": ["행정사무감사계획 채택", "안건처리"],
+      "status": "draft",
+      "minutes_uploaded": 0,
+      "last_minutes_updated_at": null,
       "plenary_dates": null,
       "plenary_dates_note": "연간 의사일정안에 없음. 회기별로 운영위원회에서 의사일정(안)을 심사해 결정 (2026-12-28 기준 미게시)."
     },
@@ -57,6 +67,9 @@
       "end_date": "2027-06-28",
       "days": 26,
       "agenda": ["행정사무감사", "2026년도 결산승인", "안건처리", "구정질문"],
+      "status": "draft",
+      "minutes_uploaded": 0,
+      "last_minutes_updated_at": null,
       "plenary_dates": null,
       "plenary_dates_note": "연간 의사일정안에 없음. 회기별로 운영위원회에서 의사일정(안)을 심사해 결정 (2026-12-28 기준 미게시)."
     },
@@ -69,6 +82,9 @@
       "end_date": "2027-09-08",
       "days": 8,
       "agenda": ["안건처리", "구정질문"],
+      "status": "draft",
+      "minutes_uploaded": 0,
+      "last_minutes_updated_at": null,
       "plenary_dates": null,
       "plenary_dates_note": "연간 의사일정안에 없음. 회기별로 운영위원회에서 의사일정(안)을 심사해 결정 (2026-12-28 기준 미게시)."
     },
@@ -81,6 +97,9 @@
       "end_date": "2027-10-27",
       "days": 9,
       "agenda": ["안건처리"],
+      "status": "draft",
+      "minutes_uploaded": 0,
+      "last_minutes_updated_at": null,
       "plenary_dates": null,
       "plenary_dates_note": "연간 의사일정안에 없음. 회기별로 운영위원회에서 의사일정(안)을 심사해 결정 (2026-12-28 기준 미게시)."
     },
@@ -93,6 +112,9 @@
       "end_date": "2027-12-17",
       "days": 25,
       "agenda": ["2028년도 예산안 심사", "안건처리", "구정질문"],
+      "status": "draft",
+      "minutes_uploaded": 0,
+      "last_minutes_updated_at": null,
       "plenary_dates": null,
       "plenary_dates_note": "연간 의사일정안에 없음. 회기별로 운영위원회에서 의사일정(안)을 심사해 결정 (2026-12-28 기준 미게시)."
     }
@@ -130,5 +152,11 @@
     "notice_board_url": "https://council.jongno.go.kr/council/bbs/BBSMSTR_000000000523/list.do?menuNo=400037",
     "calendar_url": "https://council.jongno.go.kr/council/calender/CalenderList.do?menuId=400036&menuNo=400036&cal_type=2&year=2027&month=1"
   },
-  "note": "운영위원회 원안 가결('안') 단계로 2026-12-28 기준 공지사항 게시글과 의사일정 달력에 아직 게시되지 않았다. 원문 주: '의사일정은 의장과 운영위원회 결정에 따라 변경될 수 있음'. 2026년에는 1월 초 공지 첨부본이 운영위 안과 달랐고 연중에 회기(제348회)가 추가되어 이후 번호가 밀렸다. 2027년 1월 초 공지사항 게시글(확정본/변경본)과 회기별 개회 알림·집회 공고, 전자회의록 최근회의록으로 다시 확인해야 하며, 연중에 회기가 추가되거나 날짜·번호가 바뀔 수 있다. 본회의 차수별 일자는 연간 의사일정안에 없고 회기별 의사일정(안)으로 정한다."
+  "changelog": [
+    {
+      "date": "2026-12-28",
+      "summary": "제355회 운영위원회 제2차(2026-11-25) 원안 가결 '안' 기준으로 초기 등록 (7회 93일, 공지사항·달력 미게시)"
+    }
+  ],
+  "note": "운영위원회 원안 가결('안') 단계로 2026-12-28 기준 공지사항 게시글과 의사일정 달력에 아직 게시되지 않았다. 원문 주: '의사일정은 의장과 운영위원회 결정에 따라 변경될 수 있음'. 2026년에는 1월 초 공지 첨부본이 운영위 안과 달랐고 연중에 회기(제348회)가 추가되어 이후 번호가 밀렸다. 2027년 1월 초 공지사항 게시글(확정본/변경본)과 회기별 개회 알림·집회 공고, 전자회의록 최근회의록으로 다시 확인해야 하며, 연중에 회기가 추가되거나 날짜·번호가 바뀔 수 있다. 본회의 차수별 일자는 연간 의사일정안에 없고 회기별 의사일정(안)으로 정한다. 이 파일과 SCHEDULE.md가 2027년 의사일정의 단일 기준본이다: 일정 확정·변경 시 차실장이 두 파일을 함께 갱신하고 updated_at·changelog를 남기며, 회의록 업로드 시 해당 회기의 minutes_uploaded·last_minutes_updated_at을 갱신한다. 클로드는 updated_at·changelog·각 회기 status·minutes_uploaded를 확인해 변경분과 새 회의록을 검토한 뒤 gamsidan 홈페이지에 반영한다."
 }

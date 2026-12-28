@@ -13,7 +13,7 @@
 - 원문 표제: "2027년도 종로구의회 의사일정(안)"
 - 원문 하단 주: "※ 의사일정은 의장과 운영위원회 결정에 따라 변경될 수 있음"
 - 원문 회의록 본문: "제1·2차 정례회 2회 51일과 임시회 5회 42일을 포함하여 총 7회 93일간의 일정입니다"
-- 구조화 데이터: `2027/schedule.json`
+- 구조화 데이터: `2027/schedule.json` (이 문서와 함께 2027년 의사일정의 단일 기준본. 갱신일 2026-12-28)
 
 ## 요약
 
@@ -111,3 +111,25 @@
 3. 운영위원회 게시판 — https://council.jongno.go.kr/council/bbs/BBSMSTR_000000000515/list.do?menuNo=400025
 4. 전자회의록 최근회의록 — https://bookcouncil.jongno.go.kr/kr/assembly/late.do?menuNo=400052
 5. 회기별 개회 알림·집회 공고 — 같은 공지사항 게시판 (회기 개회 약 1주 전. 예: 제347회 개회 알림 2026-01-28)
+
+## 협업 운영 흐름
+
+1. **일정 확정·변경**: 차실장이 `2027/schedule.json`과 `2027/SCHEDULE.md`를 함께 갱신하고 `updated_at`을 고친 뒤, `changelog`에 변경 내용(`이전 → 이후`)을 남긴다.
+2. **회의록 업로드**: 회기 기간 중·종료 후 차실장이 회의록 `.md`와 `meta.json`·`INDEX.md`를 올리고 `python3 scripts/validate_archive.py` 통과 후 푸시하며, 해당 회기의 `minutes_uploaded`(업로드한 `.md` 수)와 `last_minutes_updated_at`을 갱신한다.
+3. **클로드**: `2027/schedule.json`의 `updated_at`·`changelog`·각 회기 `status`·`minutes_uploaded`를 확인해 변경분과 새 회의록을 검토한 뒤 `gamsidan` 홈페이지에 반영한다.
+
+### `schedule.json`의 회기 상태 필드
+
+| 필드 | 뜻 | 초기값 |
+|---|---|---|
+| `status` | 회기 상태: `draft`(안) → `confirmed`(확정) → `changed`(변경) / `closed`(폐회) | `draft` |
+| `minutes_uploaded` | 이 저장소에 올라간 해당 회기 회의록 `.md` 파일 수 | `0` |
+| `last_minutes_updated_at` | 해당 회기 회의록(`.md`·`meta.json`·`INDEX.md`)을 마지막으로 올린 날 | `null` |
+
+## 변경 이력 (Changelog)
+
+`2027/schedule.json`의 `changelog`와 같은 내용입니다. 새 변경은 아래에 덧붙입니다.
+
+| 날짜 | 변경 내용 |
+|---|---|
+| 2026-12-28 | 초기 등록 — 제355회 운영위원회 제2차(2026-11-25) 원안 가결 '안' 기준 (7회 93일, 공지사항·달력 미게시). 회기 7건 모두 `status: draft`, `minutes_uploaded: 0` |
